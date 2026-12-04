@@ -14,6 +14,8 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.chrome.options import Options
 
+import utils.transport
+import utils.session
 #   Restaurant class to holds info about each pizza shop and retrieves busy data
 class Restaurant:
     def __init__(self, name, url, scores=None):
